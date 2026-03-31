@@ -11,7 +11,7 @@
 * **Reg No:** 25BCE10797
 * **Branch:** CSE (Core)
 * **Year:** First Year (2025-2029)
-* **Repo Link:** 
+* **Repo Link:** https://github.com/Prabhashcht/digital-literacy
 
 ---
 
